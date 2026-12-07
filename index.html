@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ehliyet Sınav Soruları 2027</title>
+<meta name="description" content="Ehliyet sınavına hazırlık uygulaması. Google Play'de ücretsiz.">
+<meta property="og:title" content="Ehliyet Sınav Soruları 2027">
+<meta property="og:description" content="Ehliyet sınavına hazırlık uygulaması. Google Play'de ücretsiz.">
+<meta property="og:image" content="icon.png">
+<meta name="theme-color" content="#0A0D14">
+<link rel="icon" href="icon.png">
+<style>
+  @font-face { font-family: J; src: url(fonts/PlusJakartaSans-Medium.ttf); font-weight: 500; }
+  @font-face { font-family: J; src: url(fonts/PlusJakartaSans-Bold.ttf); font-weight: 700; }
+  @font-face { font-family: J; src: url(fonts/PlusJakartaSans-ExtraBold.ttf); font-weight: 800; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { min-height: 100%; }
+  body {
+    font-family: J, -apple-system, system-ui, sans-serif; color: #F1F5F9; text-align: center;
+    background: radial-gradient(120% 70% at 50% 0%, #1E1B4B 0%, #0A0D14 60%) #0A0D14;
+    min-height: 100dvh; display: flex; flex-direction: column; align-items: center;
+    padding: max(48px, env(safe-area-inset-top)) 24px max(32px, env(safe-area-inset-bottom));
+  }
+  body::before { content: ""; position: fixed; inset: 0; pointer-events: none;
+    background-image: linear-gradient(#ffffff08 1px, transparent 1px), linear-gradient(90deg, #ffffff08 1px, transparent 1px);
+    background-size: 40px 40px; }
+  main { position: relative; width: 100%; max-width: 420px; display: flex; flex-direction: column; align-items: center; }
+  .ikon { width: 112px; height: 112px; border-radius: 28px; box-shadow: 0 0 0 4px #ffffffdd, 0 18px 50px #5B4BE066; }
+  h1 { margin-top: 26px; font-weight: 800; font-size: 30px; line-height: 1.1; letter-spacing: -.5px; }
+  .alt { margin-top: 10px; font-weight: 500; font-size: 16px; color: #94A3B8; line-height: 1.45; }
+  .ozellik { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .ozellik span { font-weight: 700; font-size: 13px; color: #CBD5E1; background: #ffffff0d; border: 1px solid #ffffff1a; padding: 7px 12px; border-radius: 99px; }
+  .kart { margin-top: 30px; width: 100%; border-radius: 24px; padding: 26px 22px; background: #121726; border: 2px solid #8F7CFF55; }
+  .kart h2 { font-weight: 800; font-size: 24px; line-height: 1.15; }
+  .kart h2 b { color: #FFC83D; }
+  .kart p { margin-top: 10px; font-weight: 500; font-size: 15px; color: #94A3B8; line-height: 1.5; }
+  .rozet { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 13px; letter-spacing: .8px; text-transform: uppercase;
+    color: #0A0D14; background: #FFC83D; padding: 7px 14px; border-radius: 99px; margin-bottom: 16px; }
+  .rozet i { width: 8px; height: 8px; border-radius: 50%; background: #0A0D14; animation: nabiz 1.4s infinite; }
+  @keyframes nabiz { 50% { opacity: .25; } }
+  .btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; margin-top: 14px; padding: 17px 20px; border-radius: 18px;
+    font-weight: 800; font-size: 17px; text-decoration: none; transition: transform .1s; }
+  .btn:active { transform: scale(.98); }
+  .btn.ana { background: #8F7CFF; color: #0A0D14; }
+  .btn.ikinci { font-size: 15px; background: #ffffff10; color: #F1F5F9; border: 1px solid #ffffff22; }
+  .btn svg { width: 22px; height: 22px; flex: none; }
+  .takip { margin-top: 30px; font-weight: 700; font-size: 14px; color: #64748B; }
+  .sosyal { margin-top: 12px; display: flex; gap: 10px; justify-content: center; }
+  .sosyal a { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; background: #ffffff0d; border: 1px solid #ffffff1a; color: #E2E8F0; }
+  .sosyal svg { width: 24px; height: 24px; }
+  .not { margin-top: 28px; font-weight: 500; font-size: 12px; color: #475569; line-height: 1.5; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img class="ikon" src="icon.png" alt="Uygulama simgesi">
+  <h1>Ehliyet Sınav<br>Soruları 2027</h1>
+  <p class="alt">Ehliyet sınavına çalışmanın kolay yolu.</p>
+  <div class="ozellik"><span>Deneme sınavları</span><span>Videolu sorular</span><span>Trafik levhaları</span></div>
+
+  <!-- Android ve masaüstü -->
+  <section class="kart" id="android" hidden>
+    <h2>Google Play'de <b>ücretsiz</b></h2>
+    <p>Hemen indir, ilk deneme sınavını bugün çöz.</p>
+    <a class="btn ana" id="play" href="#">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.6v18.8c0 .5.5.8.9.6l10.4-10-10.4-10c-.4-.2-.9.1-.9.6Zm12.7 7.6L6.6 3.3l11.9 6.8-1.8.1Zm0 3.6 1.8.1-11.9 6.8 10.1-6.9Zm2.3-2.3 2.4 1.4c.8.4.8 1.6 0 2L19 16.3l-2-2 2-2.8Z"/></svg>
+      Google Play'den indir
+    </a>
+  </section>
+
+  <!-- iPhone -->
+  <section class="kart" id="ios" hidden>
+    <div class="rozet"><i></i>Çok yakında</div>
+    <h2>iPhone sürümü<br><b>App Store'a geliyor</b></h2>
+    <p>Son kontrolleri yapıyoruz. Yayınlandığı gün sosyal medya hesaplarımızdan duyuracağız; takipte kal, kaçırma.</p>
+    <a class="btn ana" href="https://www.instagram.com/ustasofortr/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      Instagram'da takip et
+    </a>
+    <a class="btn ikinci" id="play2" href="#">Android'de misin? Play'den indir</a>
+  </section>
+
+  <p class="takip">Usta Şoför'ü takip et</p>
+  <div class="sosyal">
+    <a href="https://www.instagram.com/ustasofortr/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+    <a href="https://www.tiktok.com/@rakamlarkonusuyor" id="tiktok" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.2v13.2a2.9 2.9 0 1 1-2.1-2.8V9.1a6.1 6.1 0 1 0 5.3 6.1V8.6a7.6 7.6 0 0 0 4.4 1.4V6.8a4.4 4.4 0 0 1-4.4-4.4Z"/></svg></a>
+    <a href="https://www.youtube.com/@ustasofortr" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12c0 1.3.1 2.6.4 3.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8ZM10 15.2V8.8l5.2 3.2-5.2 3.2Z"/></svg></a>
+    <a href="https://www.facebook.com/ustasofortr" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.7c0-.8.5-1 .9-1H17V2.2h-3c-3.3 0-4 2.4-4 4v2.3H8V12h2v9.8h4V12h2.7l.4-3.5H14Z"/></svg></a>
+  </div>
+  <p class="not">Resmî kurum uygulaması değildir.</p>
+</main>
+<script>
+  // ?k=instagram | tiktok | youtube | facebook  → mağaza kampanya etiketi (Play Console > Kullanıcı edinme > UTM)
+  const k = (new URLSearchParams(location.search).get('k') || 'web').replace(/[^a-z0-9_-]/gi, '').slice(0, 30) || 'web';
+  const PAKET = 'com.abdullah.ehliyet';
+  const ref = encodeURIComponent(`utm_source=${k}&utm_medium=profil&utm_campaign=ustasofor`);
+  const PLAY = `https://play.google.com/store/apps/details?id=${PAKET}&referrer=${ref}`;
+  const PLAY_APP = `market://details?id=${PAKET}&referrer=${ref}`;
+  // iOS yayınlanınca doldur: `https://apps.apple.com/app/apple-store/id6832372822?pt=<SAĞLAYICI>&ct=${k}&mt=8`
+  const APP_STORE = '';
+
+  const ua = navigator.userAgent;
+  const zorla = new URLSearchParams(location.search).get('cihaz'); // önizleme: ?cihaz=ios | android
+  const ios = zorla ? zorla === 'ios' : /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const android = zorla ? zorla === 'android' : /Android/.test(ua);
+  document.getElementById('play').href = PLAY;
+  document.getElementById('play2').href = PLAY;
+
+  if (ios && APP_STORE) location.replace(APP_STORE);
+  else if (ios) document.getElementById('ios').hidden = false;
+  else {
+    document.getElementById('android').hidden = false;
+    if (android && !/[?&]kal=1/.test(location.search)) {
+      // Doğrudan Play uygulamasını aç; açılmazsa sayfa butonla kalır.
+      location.href = PLAY_APP;
+    }
+  }
+</script>
+</body>
+</html>
